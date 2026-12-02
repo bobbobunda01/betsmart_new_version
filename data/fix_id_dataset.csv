@@ -1,464 +1,439 @@
 ,fixture_id,HomeTeam,AwayTeam,comp,odds_home,odds_draw,odds_away,match_Date
-0,1557485,Nottingham Forest,Chelsea,39,2.55,3.3,2.6,2026-11-27
-1,1557484,Manchester United,Brentford,39,2.1,3.6,3.1,2026-11-28
-2,1557483,Leeds,Coventry,39,1.48,4.33,5.75,2026-11-28
-3,1557482,Ipswich,Aston Villa,39,3.5,3.8,1.9,2026-11-28
-4,1557480,Everton,Liverpool,39,3.8,3.7,1.8,2026-11-29
-5,1557481,Fulham,Bournemouth,39,2.62,3.4,2.55,2026-11-29
-6,1557478,Brighton,Newcastle,39,1.57,4.2,5.0,2026-11-29
-7,1557479,Crystal Palace,Hull City,39,1.8,3.7,4.0,2026-11-29
-8,1557486,Sunderland,Tottenham,39,3.3,3.4,2.0,2026-11-29
-9,1557477,Arsenal,Manchester City,39,1.95,3.6,3.6,2026-11-29
-10,1557491,Coventry,Ipswich,39,2.2,3.5,3.0,2026-12-01
-11,1557493,Liverpool,Sunderland,39,1.5,4.2,6.0,2026-12-02
-12,1557490,Chelsea,Crystal Palace,39,1.6,4.33,4.5,2026-12-02
-13,1557494,Manchester City,Leeds,39,1.53,4.2,5.5,2026-12-02
-14,1557492,Hull City,Nottingham Forest,39,3.9,3.5,1.9,2026-12-02
-15,1557495,Newcastle,Manchester United,39,2.5,3.7,2.5,2026-12-02
-16,1557488,Bournemouth,Brighton,39,2.4,3.5,2.62,2026-12-02
-17,1557489,Brentford,Arsenal,39,4.2,3.7,1.8,2026-12-02
-18,1557487,Aston Villa,Everton,39,1.95,3.6,3.6,2026-12-02
-19,1557496,Tottenham,Fulham,39,1.83,3.6,4.0,2026-12-03
-20,1557500,Chelsea,Liverpool,39,,,,2026-12-05
-21,1557503,Manchester United,Coventry,39,,,,2026-12-05
-22,1557498,Bournemouth,Hull City,39,,,,2026-12-05
-23,1557502,Leeds,Ipswich,39,,,,2026-12-05
-24,1557497,Aston Villa,Crystal Palace,39,,,,2026-12-05
-25,1557505,Nottingham Forest,Brighton,39,,,,2026-12-05
-26,1557499,Brentford,Manchester City,39,,,,2026-12-05
-27,1557504,Newcastle,Sunderland,39,,,,2026-12-06
-28,1557501,Everton,Fulham,39,,,,2026-12-06
-29,1557506,Tottenham,Arsenal,39,,,,2026-12-06
-30,1552830,Stade Brestois 29,Paris FC,61,3.25,3.4,2.2,2026-11-27
-31,1552828,Angers,Lens,61,4.5,4.0,1.67,2026-11-28
-32,1552834,Nice,Estac Troyes,61,1.65,3.8,5.0,2026-11-28
-33,1552835,Paris Saint Germain,Lorient,61,1.22,6.0,12.0,2026-11-28
-34,1552831,Le Havre,Strasbourg,61,2.88,3.75,2.2,2026-11-28
-35,1552832,Le Mans,Lille,61,3.7,3.4,2.0,2026-11-28
-36,1552829,Auxerre,Marseille,61,3.9,3.75,1.83,2026-11-29
-37,1552836,Toulouse,Rennes,61,2.5,3.7,2.5,2026-11-29
-38,1552833,Lyon,Monaco,61,2.4,3.3,2.8,2026-11-29
-39,1552844,Toulouse,Paris Saint Germain,61,6.0,4.5,1.48,2026-12-04
-40,1552838,Lille,Auxerre,61,1.5,4.0,6.25,2026-12-05
-41,1552840,Monaco,Angers,61,1.3,5.25,8.5,2026-12-05
-42,1552843,Strasbourg,Lorient,61,2.05,3.4,3.5,2026-12-05
-43,1552841,Paris FC,Le Mans,61,1.42,4.33,6.5,2026-12-05
-44,1552837,Lens,Le Havre,61,1.44,4.33,6.5,2026-12-05
-45,1552845,Estac Troyes,Lyon,61,3.6,3.5,1.95,2026-12-06
-46,1552842,Rennes,Stade Brestois 29,61,1.73,3.8,4.33,2026-12-06
-47,1552839,Marseille,Nice,61,1.9,3.7,3.6,2026-12-06
-48,1575237,Werder Bremen,Borussia Mönchengladbach,78,1.7,4.1,4.1,2026-11-27
-49,1575234,FSV Mainz 05,Union Berlin,78,1.5,4.33,5.75,2026-11-28
-50,1575235,Hamburger SV,Bayern München,78,8.5,6.0,1.25,2026-11-28
-51,1575238,SC Paderborn 07,FC Schalke 04,78,2.38,3.3,2.88,2026-11-28
-52,1575236,1. FC Köln,SV Elversberg,78,2.0,3.7,3.4,2026-11-28
-53,1575231,VfB Stuttgart,Eintracht Frankfurt,78,1.73,4.33,3.8,2026-11-28
-54,1575233,SC Freiburg,RB Leipzig,78,2.6,4.0,2.3,2026-11-29
-55,1575232,1899 Hoffenheim,FC Augsburg,78,1.73,4.33,3.8,2026-11-29
-56,1575230,Borussia Dortmund,Bayer Leverkusen,78,2.05,3.8,3.0,2026-11-29
-57,1575239,Bayern München,SC Paderborn 07,78,,,,2026-12-04
-58,1575242,SC Freiburg,1899 Hoffenheim,78,,,,2026-12-05
-59,1575241,Bayer Leverkusen,Borussia Mönchengladbach,78,,,,2026-12-05
-60,1575244,FC Augsburg,1. FC Köln,78,,,,2026-12-05
-61,1575240,RB Leipzig,FSV Mainz 05,78,,,,2026-12-05
-62,1575245,Union Berlin,Hamburger SV,78,,,,2026-12-05
-63,1575243,Eintracht Frankfurt,Werder Bremen,78,,,,2026-12-05
-64,1575246,FC Schalke 04,Borussia Dortmund,78,,,,2026-12-06
-65,1575247,SV Elversberg,VfB Stuttgart,78,,,,2026-12-06
-66,1570468,Levante,Racing Santander,140,2.05,3.6,3.2,2026-11-27
-67,1570463,Real Betis,Rayo Vallecano,140,1.57,4.1,5.25,2026-11-28
-68,1570469,Malaga,Athletic Club,140,4.2,3.75,1.73,2026-11-28
-69,1570466,Elche,Atletico Madrid,140,6.25,4.33,1.44,2026-11-28
-70,1570470,Real Madrid,Alaves,140,1.14,8.0,15.0,2026-11-28
-71,1570472,Valencia,Osasuna,140,2.05,3.3,3.4,2026-11-29
-72,1570465,Deportivo La Coruna,Barcelona,140,9.0,5.75,1.25,2026-11-29
-73,1570464,Celta Vigo,Villarreal,140,2.7,3.4,2.45,2026-11-29
-74,1570471,Real Sociedad,Sevilla,140,2.1,3.5,3.2,2026-11-29
-75,1570467,Espanyol,Getafe,140,1.95,3.25,4.1,2026-11-30
-76,1570561,Real Sociedad,Real Madrid,140,6.0,4.75,1.45,2026-12-02
-77,1570555,Barcelona,Atletico Madrid,140,1.38,5.0,6.5,2026-12-02
-78,1570473,Alaves,Espanyol,140,1.9,3.4,3.9,2026-12-04
-79,1570479,Racing Santander,Deportivo La Coruna,140,2.35,3.6,2.75,2026-12-05
-80,1570480,Rayo Vallecano,Levante,140,1.8,3.75,4.0,2026-12-05
-81,1570482,Villarreal,Real Sociedad,140,1.67,4.1,4.2,2026-12-05
-82,1570476,Barcelona,Celta Vigo,140,1.09,10.0,15.0,2026-12-05
-83,1570478,Osasuna,Elche,140,2.05,3.3,3.4,2026-12-06
-84,1570474,Athletic Club,Real Madrid,140,4.75,4.0,1.62,2026-12-06
-85,1570477,Getafe,Valencia,140,2.35,2.9,3.3,2026-12-06
-86,1570475,Atletico Madrid,Real Betis,140,,,,2026-12-06
-87,1570481,Sevilla,Malaga,140,,,,2026-12-07
-88,1550216,Venezia,Bologna,135,3.4,3.25,2.15,2026-11-27
-89,1550210,Frosinone,Parma,135,1.55,4.0,5.25,2026-11-28
-90,1550214,Torino,Lazio,135,3.4,3.4,2.05,2026-11-28
-91,1550211,Inter,Genoa,135,1.3,5.0,9.0,2026-11-28
-92,1550215,Udinese,Fiorentina,135,3.1,3.4,2.2,2026-11-29
-93,1550213,Sassuolo,Napoli,135,4.75,3.9,1.65,2026-11-29
-94,1550207,AS Roma,Monza,135,1.18,6.5,13.0,2026-11-29
-95,1550209,Como,Juventus,135,2.1,3.4,3.3,2026-11-29
-96,1550212,Lecce,Atalanta,135,3.7,3.5,1.9,2026-11-30
-97,1550208,Cagliari,AC Milan,135,4.5,3.7,1.7,2026-11-30
-98,1550218,Bologna,AS Roma,135,3.75,3.75,1.85,2026-12-04
-99,1550224,Monza,Como,135,6.0,4.75,1.44,2026-12-05
-100,1550220,Frosinone,Inter,135,5.75,5.0,1.42,2026-12-05
-101,1550225,Napoli,Lecce,135,1.33,4.5,8.5,2026-12-05
-102,1550221,Genoa,Torino,135,2.25,3.0,3.25,2026-12-06
-103,1550223,Lazio,Atalanta,135,1.9,3.6,3.7,2026-12-06
-104,1550222,Juventus,Udinese,135,1.38,4.75,8.0,2026-12-06
-105,1550217,AC Milan,Parma,135,1.22,5.75,10.0,2026-12-06
-106,1550226,Venezia,Sassuolo,135,2.2,3.5,3.0,2026-12-07
-107,1550219,Fiorentina,Cagliari,135,1.62,3.75,5.5,2026-12-07
-108,1552238,Groningen,Willem II,88,1.42,4.75,5.75,2026-11-27
-109,1552236,Excelsior,Telstar,88,1.95,3.4,3.75,2026-11-28
-110,1552240,PSV Eindhoven,GO Ahead Eagles,88,1.25,6.25,9.5,2026-11-28
-111,1552234,Cambuur,Sparta Rotterdam,88,2.15,3.75,3.0,2026-11-28
-112,1552235,ADO Den Haag,Utrecht,88,2.7,3.6,2.35,2026-11-29
-113,1552241,Fortuna Sittard,Heerenveen,88,3.75,3.5,1.9,2026-11-29
-114,1552237,Feyenoord,Ajax,88,2.15,3.9,2.88,2026-11-29
-115,1552242,PEC Zwolle,AZ Alkmaar,88,5.0,4.2,1.57,2026-11-29
-116,1552239,NEC Nijmegen,Twente,88,4.33,3.6,1.75,2026-11-29
-117,1552250,Telstar,Groningen,88,2.75,3.7,2.3,2026-12-04
-118,1552251,Willem II,Feyenoord,88,12.0,7.5,1.17,2026-12-05
-119,1552249,Sparta Rotterdam,NEC Nijmegen,88,2.55,3.75,2.45,2026-12-05
-120,1552244,AZ Alkmaar,PSV Eindhoven,88,3.2,4.1,1.95,2026-12-05
-121,1552248,Fortuna Sittard,PEC Zwolle,88,2.05,3.7,3.25,2026-12-05
-122,1552247,Heerenveen,Cambuur,88,1.45,4.75,6.0,2026-12-06
-123,1552243,Ajax,Utrecht,88,1.25,6.0,10.0,2026-12-06
-124,1552246,GO Ahead Eagles,Twente,88,4.75,4.5,1.6,2026-12-06
-125,1552245,ADO Den Haag,Excelsior,88,2.1,3.7,3.1,2026-12-06
-126,1555436,FC Vaduz,FC Zurich,207,2.15,4.0,2.7,2026-11-28
-127,1555431,Grasshoppers,FC Basel 1893,207,2.88,3.9,2.1,2026-11-28
-128,1555433,Servette FC,Lausanne,207,1.95,3.7,3.3,2026-11-28
-129,1555432,FC Luzern,FC Lugano,207,2.7,3.75,2.25,2026-11-29
-130,1555434,FC Sion,BSC Young Boys,207,2.25,4.1,2.55,2026-11-29
-131,1555435,FC Thun,FC ST. Gallen,207,3.1,4.2,1.91,2026-11-29
-132,1555441,FC Vaduz,BSC Young Boys,207,,,,2026-12-05
-133,1555440,FC Thun,FC Luzern,207,,,,2026-12-05
-134,1555442,FC Zurich,FC Lugano,207,,,,2026-12-05
-135,1555437,FC Basel 1893,Servette FC,207,,,,2026-12-06
-136,1555439,FC ST. Gallen,Grasshoppers,207,,,,2026-12-06
-137,1555438,Lausanne,FC Sion,207,,,,2026-12-06
-138,1575551,Maritimo,Nacional,94,2.1,3.3,3.4,2026-11-27
-139,1575552,Moreirense,Santa Clara,94,3.2,3.0,2.3,2026-11-28
-140,1575546,Arouca,Rio Ave,94,1.65,3.75,4.75,2026-11-28
-141,1575545,Academico Viseu,Alverca,94,2.45,3.2,2.8,2026-11-28
-142,1575553,Vitória SC,Estrela,94,1.53,3.9,5.75,2026-11-28
-143,1575550,GIL Vicente,Estoril,94,1.8,3.5,4.2,2026-11-29
-144,1575549,FC Porto,Sporting CP,94,1.91,3.5,3.8,2026-11-29
-145,1575547,Benfica,Famalicao,94,1.17,7.0,13.0,2026-11-30
-146,1575548,Casa Pia,SC Braga,94,7.0,4.1,1.45,2026-11-30
-147,1575562,Sporting CP,Maritimo,94,,,,2026-12-04
-148,1575559,Nacional,Benfica,94,,,,2026-12-05
-149,1575561,Santa Clara,FC Porto,94,,,,2026-12-05
-150,1575555,SC Braga,Arouca,94,,,,2026-12-05
-151,1575560,Rio Ave,Casa Pia,94,,,,2026-12-06
-152,1575557,Estrela,GIL Vicente,94,,,,2026-12-06
-153,1575556,Estoril,Vitória SC,94,,,,2026-12-06
-154,1575558,Famalicao,Academico Viseu,94,,,,2026-12-06
-155,1575554,Alverca,Moreirense,94,,,,2026-12-07
-156,1584475,Alanyaspor,Konyaspor,203,2.55,3.25,2.62,2026-11-27
-157,1584482,Rizespor,Kasımpaşa,203,1.85,3.7,3.8,2026-11-27
-158,1584483,Samsunspor,Gençlerbirliği S.K.,203,1.83,3.4,3.9,2026-11-28
-159,1584480,Gaziantep FK,Amed,203,3.4,3.5,1.95,2026-11-28
-160,1584477,Çorum FK,Kocaelispor,203,1.85,3.3,3.9,2026-11-29
-161,1584478,Eyüpspor,Başakşehir,203,5.25,4.1,1.55,2026-11-29
-162,1584479,Fenerbahçe,Erzurumspor FK,203,1.25,5.25,10.0,2026-11-29
-163,1584481,Göztepe,Trabzonspor,203,3.1,3.6,2.05,2026-11-30
-164,1584476,Beşiktaş,Galatasaray,203,2.05,4.0,2.9,2026-11-30
-165,1584488,Galatasaray,Rizespor,203,,,,2026-12-04
-166,1584491,Konyaspor,Gaziantep FK,203,,,,2026-12-05
-167,1584484,Amed,Alanyaspor,203,,,,2026-12-05
-168,1584485,Başakşehir,Fenerbahçe,203,,,,2026-12-05
-169,1584487,Erzurumspor FK,Kocaelispor,203,,,,2026-12-06
-170,1584486,Beşiktaş,Samsunspor,203,,,,2026-12-06
-171,1584489,Gençlerbirliği S.K.,Eyüpspor,203,,,,2026-12-06
-172,1584492,Trabzonspor,Çorum FK,203,,,,2026-12-06
-173,1584490,Kasımpaşa,Göztepe,203,,,,2026-12-07
-174,1558692,OH Leuven,Kortrijk,144,1.91,3.6,3.75,2026-11-27
-175,1558697,KVC Westerlo,RAAL La Louvière,144,1.91,3.75,3.6,2026-11-28
-176,1558690,Cercle Brugge,KV Mechelen,144,1.91,3.75,3.6,2026-11-28
-177,1558693,Lommel United,Zulte Waregem,144,2.6,3.6,2.4,2026-11-28
-178,1558691,Charleroi,SK Beveren,144,1.53,4.2,5.5,2026-11-28
-179,1558696,St. Truiden,Genk,144,2.45,3.75,2.6,2026-11-29
-180,1558689,Antwerp,Anderlecht,144,3.4,3.9,1.9,2026-11-29
-181,1558695,Standard Liege,Club Brugge KV,144,5.25,4.75,1.5,2026-11-29
-182,1558694,Union St. Gilloise,Gent,144,1.45,4.33,7.0,2026-11-29
-183,1593372,Volos NFC,Asteras Tripolis,197,2.5,3.3,2.6,2026-11-28
-184,1593369,Iraklis 1908,Panetolikos,197,1.8,3.5,4.2,2026-11-28
-185,1593370,Kifisia,Kalamata,197,1.8,3.4,4.33,2026-11-28
-186,1593368,Atromitos,Panathinaikos,197,7.0,4.4,1.4,2026-11-29
-187,1593371,OFI,Levadiakos,197,2.0,3.2,3.7,2026-11-29
-188,1593367,Aris Thessalonikis,Olympiakos Piraeus,197,4.6,3.5,1.73,2026-11-29
-189,1593366,AEK Athens FC,PAOK,197,1.62,4.0,4.75,2026-11-29
-190,1593376,Olympiakos Piraeus,AEK Athens FC,197,2.05,3.3,3.4,2026-12-05
-191,1593374,Kalamata,Levadiakos,197,2.45,3.2,2.75,2026-12-06
-192,1593373,Asteras Tripolis,Kifisia,197,2.25,3.2,3.0,2026-12-06
-193,1593377,Panathinaikos,Aris Thessalonikis,197,1.38,4.5,7.5,2026-12-06
-194,1593379,PAOK,Volos NFC,197,1.22,6.0,12.0,2026-12-06
-195,1593375,OFI,Iraklis 1908,197,2.05,3.3,3.5,2026-12-06
-196,1593378,Panetolikos,Atromitos,197,3.2,3.2,2.2,2026-12-07
-197,1492461,Atletico-MG,Corinthians,71,2.4,3.3,3.0,2026-11-25
-198,1492478,Sao Paulo,Remo,71,1.4,4.5,9.0,2026-11-26
-199,1492475,Fluminense,Cruzeiro,71,1.95,3.7,3.5,2026-11-27
-200,1492471,Botafogo,Bahia,71,2.05,3.6,3.2,2026-11-29
-201,1492479,Vitoria,Santos,71,3.0,3.4,2.25,2026-11-29
-202,1492474,Coritiba,Flamengo,71,4.1,3.9,1.73,2026-11-29
-203,1492476,Internacional,RB Bragantino,71,1.91,3.5,3.75,2026-11-29
-204,1492473,Corinthians,Gremio,71,,,,2026-11-29
-205,1492477,Mirassol,Atletico Paranaense,71,2.0,3.5,3.5,2026-11-29
-206,1492470,Atletico-MG,Vasco DA Gama,71,,,,2026-11-29
-207,1492481,Bahia,Atletico-MG,71,,,,2026-12-03
-208,1492486,Palmeiras,Coritiba,71,,,,2026-12-03
-209,1492484,Flamengo,Chapecoense-sc,71,,,,2026-12-03
-210,1492488,Santos,Botafogo,71,,,,2026-12-03
-211,1492485,Gremio,Mirassol,71,,,,2026-12-03
-212,1492489,Vasco DA Gama,Vitoria,71,,,,2026-12-03
-213,1492480,Atletico Paranaense,Sao Paulo,71,,,,2026-12-03
-214,1492483,Cruzeiro,Internacional,71,,,,2026-12-03
-215,1492482,RB Bragantino,Fluminense,71,,,,2026-12-03
-216,1492487,Remo,Corinthians,71,,,,2026-12-03
-217,1556717,ST Mirren,Kilmarnock,179,2.1,3.6,3.2,2026-11-28
-218,1556712,Aberdeen,Dundee,179,1.85,3.7,3.6,2026-11-28
-219,1556716,Rangers,Falkirk,179,1.25,5.75,9.0,2026-11-28
-220,1556713,Dundee Utd,ST Johnstone,179,1.67,4.2,4.33,2026-11-28
-221,1556715,Motherwell,Hibernian,179,2.45,3.6,2.55,2026-11-28
-222,1556714,Heart Of Midlothian,Celtic,179,3.6,4.1,1.83,2026-11-29
-223,1556721,Kilmarnock,Hibernian,179,3.8,3.9,1.8,2026-12-02
-224,1556718,Dundee,Celtic,179,7.5,5.5,1.3,2026-12-02
-225,1556720,Heart Of Midlothian,Aberdeen,179,1.53,4.33,5.75,2026-12-02
-226,1556722,Rangers,Dundee Utd,179,1.28,5.75,8.5,2026-12-02
-227,1556723,ST Johnstone,ST Mirren,179,2.1,3.6,3.1,2026-12-02
-228,1556719,Falkirk,Motherwell,179,2.15,3.6,3.0,2026-12-02
-229,1556725,Celtic,ST Johnstone,179,,,,2026-12-05
-230,1556724,Aberdeen,Dundee Utd,179,,,,2026-12-05
-231,1556726,Dundee,Falkirk,179,,,,2026-12-05
-232,1556728,Motherwell,Kilmarnock,179,,,,2026-12-05
-233,1556729,ST Mirren,Heart Of Midlothian,179,,,,2026-12-05
-234,1556727,Hibernian,Rangers,179,,,,2026-12-07
-235,1556882,Morton,Ayr Utd,180,2.8,3.25,2.3,2026-12-01
-236,1556897,Dunfermline,Arbroath,180,1.42,4.0,6.25,2026-12-01
-237,1556906,Livingston,Raith Rovers,180,1.85,3.4,3.6,2026-12-04
-238,1556908,Partick,Dunfermline,180,1.95,3.4,3.25,2026-12-05
-239,1556907,Morton,Inverness CT,180,4.0,3.8,1.67,2026-12-05
-240,1556909,Queen's Park,Arbroath,180,2.8,3.2,2.25,2026-12-05
-241,1556910,Stenhousemuir,Ayr Utd,180,2.38,3.2,2.62,2026-12-05
-242,1647399,FC Anyang,Jeju United FC,292,2.25,3.2,2.9,2026-11-28
-243,1647384,FC Seoul,Daejeon Citizen,292,2.4,3.4,2.62,2026-11-28
-244,1647400,Bucheon FC 1995,Gimcheon Sangmu FC,292,2.8,3.1,2.38,2026-11-28
-245,1647401,Pohang Steelers,Gwangju FC,292,1.95,3.3,3.6,2026-11-28
-246,1647385,Ulsan Hyundai FC,Jeonbuk Motors,292,2.05,3.4,3.1,2026-11-29
-247,1647386,Incheon United,Gangwon FC,292,2.45,2.9,2.9,2026-11-29
-248,1647402,FC Anyang,Gwangju FC,292,,,,2026-12-05
-249,1647404,Jeju United FC,Bucheon FC 1995,292,,,,2026-12-05
-250,1647403,Gimcheon Sangmu FC,Pohang Steelers,292,,,,2026-12-05
-251,1647388,Gangwon FC,FC Seoul,292,,,,2026-12-06
-252,1647387,Daejeon Citizen,Ulsan Hyundai FC,292,,,,2026-12-06
-253,1647389,Jeonbuk Motors,Incheon United,292,,,,2026-12-06
-254,1649565,Boca Juniors,Independ. Rivadavia,128,1.67,3.5,5.75,2026-11-26
-255,1651631,Rosario Central,Barracas Central,128,1.53,3.8,6.25,2026-11-29
-256,1651632,Velez Sarsfield,Independiente,128,2.05,3.2,3.75,2026-11-29
-257,1651630,Instituto Cordoba,River Plate,128,3.4,3.1,2.15,2026-11-29
-258,1636298,Marseille,Levski Sofia,3,1.38,5.0,8.0,2026-11-26
-259,1636244,Celta Vigo,Bournemouth,3,3.7,3.6,2.0,2026-11-26
-260,1636231,Beşiktaş,Hapoel Beer Sheva,3,1.22,7.5,10.0,2026-11-26
-261,1636307,Olympiakos Piraeus,AC Milan,3,2.88,3.5,2.35,2026-11-26
-262,1636315,Plzen,Benfica,3,5.75,5.0,1.45,2026-11-26
-263,1636334,Red Bull Salzburg,Ararat-Armenia,3,1.17,7.5,15.0,2026-11-26
-264,1636255,Dinamo Zagreb,Bayer Leverkusen,3,4.2,4.5,1.67,2026-11-26
-265,1636329,Union St. Gilloise,Lech Poznan,3,1.33,5.25,8.0,2026-11-26
-266,1636252,Crystal Palace,Real Sociedad,3,2.0,3.9,3.3,2026-11-26
-267,1636294,Lyon,Lillestrom,3,1.18,8.0,12.0,2026-11-26
-268,1636270,1899 Hoffenheim,Sturm Graz,3,1.33,5.25,8.0,2026-11-26
-269,1636301,NEC Nijmegen,Rennes,3,3.1,3.8,2.15,2026-11-26
-270,1636277,Juventus,Omonia Nicosia,3,1.18,7.5,13.0,2026-11-26
-271,1636336,Sparta Praha,AZ Alkmaar,3,2.9,3.6,2.3,2026-11-26
-272,1636261,Ferencvarosi TC,Celje,3,1.36,5.0,8.0,2026-11-26
-273,1636343,Sunderland,Jagiellonia,3,1.22,6.0,13.0,2026-11-26
-274,1636305,OFI,Anderlecht,3,4.5,3.75,1.75,2026-11-26
-275,1636349,Torreense,Celtic,3,4.75,4.2,1.65,2026-11-26
-276,1635728,Slavia Praha,Villarreal,2,3.2,3.75,2.1,2026-11-25
-277,1635718,Sabah FA,Barcelona,2,23.0,10.0,1.08,2026-11-25
-278,1635682,Lille,Bayern München,2,5.25,4.1,1.6,2026-11-25
-279,1635703,Paris Saint Germain,AS Roma,2,1.45,4.75,6.25,2026-11-25
-280,1635735,Sporting CP,Manchester United,2,2.55,3.6,2.6,2026-11-25
-281,1635673,Inter,VfB Stuttgart,2,1.4,5.5,6.25,2026-11-25
-282,1635625,Atletico Madrid,Viking,2,1.11,8.5,19.0,2026-11-25
-283,1635724,Shakhtar Donetsk,Fenerbahçe,2,2.8,3.5,2.45,2026-11-25
-284,1635642,Club Brugge KV,Liverpool,2,4.33,4.75,1.6,2026-11-25
-285,1635749,Villarreal,Sabah FA,2,,,,2026-12-08
-286,1635744,Viking,Feyenoord,2,,,,2026-12-08
-287,1635696,Manchester United,RB Leipzig,2,,,,2026-12-08
-288,1635618,Aston Villa,Paris Saint Germain,2,,,,2026-12-08
-289,1635633,Bayern München,Slavia Praha,2,,,,2026-12-08
-290,1635699,Napoli,Club Brugge KV,2,,,,2026-12-08
-291,1635615,AS Roma,Sporting CP,2,,,,2026-12-08
-292,1635626,Barcelona,Manchester City,2,,,,2026-12-08
-293,1635608,AEK Athens FC,Galatasaray,2,,,,2026-12-08
-294,1635637,Real Betis,Como,2,,,,2026-12-09
-295,1635732,Slovan Bratislava,Shakhtar Donetsk,2,,,,2026-12-09
-296,1635687,Liverpool,FC Porto,2,,,,2026-12-09
-297,1635610,Arsenal,Real Madrid,2,,,,2026-12-09
-298,1635680,Lens,Bodo/Glimt,2,,,,2026-12-09
-299,1635650,Borussia Dortmund,Inter,2,,,,2026-12-09
-300,1635740,VfB Stuttgart,Lille,2,,,,2026-12-09
-301,1635706,PSV Eindhoven,Atletico Madrid,2,,,,2026-12-09
-302,1635676,Lask Linz,Fenerbahçe,2,,,,2026-12-09
-303,1612286,El Geish,Future FC,233,2.62,2.7,2.75,2026-11-25
-304,1612287,Enppi,Ceramica Cleopatra,233,3.6,3.1,1.95,2026-11-25
-305,1612288,Ghazl El Mehalla,Petrojet,233,2.88,2.8,2.45,2026-11-25
-306,1612289,El Geish,Wadi Degla,233,,,,2026-12-08
-307,1612290,National Bank of Egypt,El Gouna FC,233,,,,2026-12-08
-308,1612291,Al Ittihad,Enppi,233,,,,2026-12-08
-309,1612292,Ceramica Cleopatra,El Mokawloon,233,,,,2026-12-08
-310,1612293,Petrojet,Pyramids FC,233,,,,2026-12-09
-311,1612295,Zamalek SC,AL Masry,233,,,,2026-12-09
-312,1612294,Future FC,Olympic El Qanah,233,,,,2026-12-09
-313,1651505,Toluca,Atlas,262,1.45,4.75,6.25,2026-11-26
-314,1651503,Monterrey,Club America,262,2.25,3.5,3.0,2026-11-26
-315,1651504,CF Pachuca,Guadalajara Chivas,262,2.6,3.7,2.55,2026-11-27
-316,1651502,Leon,Cruz Azul,262,3.2,3.6,2.2,2026-11-27
-317,1651509,Guadalajara Chivas,CF Pachuca,262,,,,2026-11-28
-318,1651506,Atlas,Toluca,262,,,,2026-11-28
-319,1651507,Club America,Monterrey,262,,,,2026-11-28
-320,1651508,Cruz Azul,Leon,262,,,,2026-11-28
-321,1552546,Montpellier,Nantes,62,2.5,3.2,2.5,2026-12-04
-322,1552543,Dijon,Sochaux,62,2.0,3.2,3.3,2026-12-04
-323,1552542,Clermont Foot,Metz,62,3.3,3.25,2.0,2026-12-04
-324,1552545,Grenoble,Guingamp,62,3.0,3.2,2.1,2026-12-04
-325,1552548,Saint Etienne,Nancy,62,1.62,3.5,4.75,2026-12-04
-326,1552541,Boulogne,PAU,62,2.15,3.0,3.1,2026-12-04
-327,1552547,Rodez,Reims,62,3.0,3.4,2.05,2026-12-04
-328,1552544,Dunkerque,RED Star FC 93,62,2.88,3.25,2.15,2026-12-04
-329,1552540,Annecy,Laval,62,2.1,3.1,3.1,2026-12-04
-330,1576242,VfL Bochum,SV Darmstadt 98,79,1.75,3.8,4.1,2026-11-27
-331,1576245,1. FC Heidenheim,1. FC Nürnberg,79,2.05,4.0,2.88,2026-11-27
-332,1576246,Hertha BSC,Karlsruher SC,79,1.42,4.75,5.75,2026-11-28
-333,1576249,Dynamo Dresden,FC St. Pauli,79,2.7,3.4,2.4,2026-11-28
-334,1576247,Holstein Kiel,1. FC Kaiserslautern,79,2.3,3.5,2.75,2026-11-28
-335,1576250,VfL Osnabrück,Hannover 96,79,3.0,3.6,2.1,2026-11-28
-336,1576244,SpVgg Greuther Fürth,Arminia Bielefeld,79,3.0,3.6,2.15,2026-11-29
-337,1576248,1. FC Magdeburg,Energie Cottbus,79,1.62,4.33,4.2,2026-11-29
-338,1576243,Eintracht Braunschweig,VfL Wolfsburg,79,3.6,3.9,1.8,2026-11-29
-339,1576251,Arminia Bielefeld,Dynamo Dresden,79,,,,2026-12-04
-340,1576252,Energie Cottbus,VfL Osnabrück,79,,,,2026-12-04
-341,1576257,1. FC Nürnberg,VfL Bochum,79,,,,2026-12-05
-342,1576255,1. FC Kaiserslautern,SpVgg Greuther Fürth,79,,,,2026-12-05
-343,1576256,Karlsruher SC,Holstein Kiel,79,,,,2026-12-05
-344,1576254,Hannover 96,Hertha BSC,79,,,,2026-12-05
-345,1576259,VfL Wolfsburg,1. FC Magdeburg,79,,,,2026-12-06
-346,1576253,SV Darmstadt 98,Eintracht Braunschweig,79,,,,2026-12-06
-347,1576258,FC St. Pauli,1. FC Heidenheim,79,,,,2026-12-06
-348,1601615,Cremonese,Avellino,136,2.0,3.1,4.1,2026-11-25
-349,1601622,Pisa,Modena,136,2.4,3.1,3.1,2026-11-25
-350,1601620,Padova,Sampdoria,136,3.1,3.1,2.38,2026-11-25
-351,1601619,Mantova,Arezzo,136,1.7,3.75,4.75,2026-11-25
-352,1601631,Sampdoria,Cremonese,136,2.4,3.1,2.88,2026-11-28
-353,1601624,Ascoli,Virtus Entella,136,1.85,3.3,4.1,2026-11-28
-354,1601627,Empoli,Hellas Verona,136,3.6,3.3,1.95,2026-11-28
-355,1601623,Arezzo,Pisa,136,3.8,3.4,1.85,2026-11-28
-356,1601629,Modena,Padova,136,1.5,3.9,6.25,2026-11-28
-357,1601632,Sudtirol,Mantova,136,2.7,3.1,2.55,2026-11-28
-358,1601625,Carrarese,Juve Stabia,136,2.05,3.25,3.5,2026-11-28
-359,1601626,Catanzaro,Avellino,136,2.45,3.2,2.8,2026-11-28
-360,1601628,Vicenza Virtus,Cesena,136,2.38,3.25,2.88,2026-11-28
-361,1601630,Palermo,Benevento,136,1.8,3.6,4.0,2026-11-28
-362,1601642,Hellas Verona,Palermo,136,,,,2026-12-05
-363,1601634,Cesena,Carrarese,136,2.0,3.25,3.5,2026-12-05
-364,1601635,Cremonese,Catanzaro,136,,,,2026-12-05
-365,1601636,Virtus Entella,Empoli,136,,,,2026-12-05
-366,1601633,Avellino,Sudtirol,136,,,,2026-12-05
-367,1601641,Pisa,Sampdoria,136,1.91,3.4,3.6,2026-12-05
-368,1601637,Juve Stabia,Benevento,136,,,,2026-12-05
-369,1601640,Padova,Vicenza Virtus,136,2.05,3.3,3.3,2026-12-05
-370,1601639,Modena,Arezzo,136,1.44,4.0,7.0,2026-12-05
-371,1601638,Mantova,Ascoli,136,2.38,3.1,2.9,2026-12-05
-372,1601651,Sampdoria,Modena,136,,,,2026-12-08
-373,1601652,Hellas Verona,Avellino,136,,,,2026-12-08
-374,1601645,Benevento,Padova,136,,,,2026-12-08
-375,1601644,Ascoli,Juve Stabia,136,,,,2026-12-08
-376,1601648,Empoli,Sudtirol,136,,,,2026-12-08
-377,1601650,Palermo,Cremonese,136,,,,2026-12-08
-378,1601643,Arezzo,Cesena,136,,,,2026-12-08
-379,1601646,Carrarese,Pisa,136,,,,2026-12-08
-380,1601649,Vicenza Virtus,Mantova,136,,,,2026-12-08
-381,1601647,Catanzaro,Virtus Entella,136,,,,2026-12-08
-382,1563286,Watford,Blackburn,40,2.5,3.25,2.75,2026-11-25
-383,1563284,Burnley,Birmingham,40,2.7,3.3,2.5,2026-11-25
-384,1563283,Bolton,West Brom,40,3.7,3.5,1.95,2026-11-25
-385,1563285,Stoke City,Millwall,40,2.25,3.25,3.2,2026-11-25
-386,1563294,Southampton,Middlesbrough,40,2.8,3.6,2.2,2026-11-27
-387,1563292,Preston,Norwich,40,4.5,4.0,1.62,2026-11-28
-388,1563288,Blackburn,Charlton,40,1.8,3.5,4.1,2026-11-28
-389,1563290,Lincoln,Wolves,40,5.0,3.8,1.62,2026-11-28
-390,1563297,West Ham,Stoke City,40,1.53,4.1,5.25,2026-11-28
-391,1563287,Birmingham,Bolton,40,1.48,4.2,6.25,2026-11-28
-392,1563291,Millwall,Burnley,40,2.2,3.5,2.9,2026-11-28
-393,1563296,West Brom,Bristol City,40,1.73,3.6,4.33,2026-11-28
-394,1563289,Derby,Watford,40,2.1,3.4,3.2,2026-11-28
-395,1563293,QPR,Sheffield Utd,40,2.1,3.5,3.2,2026-11-28
-396,1563298,Wrexham,Portsmouth,40,1.91,3.4,3.75,2026-11-28
-397,1563295,Swansea,Cardiff,40,1.95,3.6,3.3,2026-11-29
-398,1563307,Sheffield Utd,West Ham,40,,,,2026-12-04
-399,1563309,Watford,Millwall,40,,,,2026-12-05
-400,1563300,Bristol City,Swansea,40,,,,2026-12-05
-401,1563299,Bolton,Blackburn,40,,,,2026-12-05
-402,1563304,Middlesbrough,Derby,40,,,,2026-12-05
-403,1563310,Wolves,Southampton,40,,,,2026-12-05
-404,1563302,Cardiff,Lincoln,40,,,,2026-12-05
-405,1563305,Norwich,Wrexham,40,,,,2026-12-05
-406,1563308,Stoke City,QPR,40,,,,2026-12-05
-407,1563303,Charlton,Birmingham,40,,,,2026-12-05
-408,1563306,Portsmouth,West Brom,40,,,,2026-12-05
-409,1563301,Burnley,Preston,40,,,,2026-12-06
-410,1563313,Millwall,Sheffield Utd,40,,,,2026-12-08
-411,1563316,West Brom,Cardiff,40,,,,2026-12-08
-412,1563312,Blackburn,Norwich,40,,,,2026-12-08
-413,1563314,QPR,Wolves,40,,,,2026-12-08
-414,1563315,Swansea,Bolton,40,,,,2026-12-08
-415,1563318,Wrexham,Charlton,40,,,,2026-12-08
-416,1563317,West Ham,Middlesbrough,40,,,,2026-12-08
-417,1563311,Birmingham,Watford,40,,,,2026-12-08
-418,1563321,Preston,Portsmouth,40,,,,2026-12-09
-419,1563319,Derby,Bristol City,40,,,,2026-12-09
-420,1563320,Lincoln,Stoke City,40,,,,2026-12-09
-421,1563322,Southampton,Burnley,40,,,,2026-12-09
-422,1570043,Leganes,Sabadell,141,2.4,3.0,3.0,2026-11-27
-423,1570042,Las Palmas,FC Andorra,141,2.05,3.4,3.25,2026-11-28
-424,1570036,Albacete,Tenerife,141,2.2,3.2,3.2,2026-11-28
-425,1570040,Eldense,Girona,141,2.9,3.4,2.3,2026-11-28
-426,1570039,Eibar,Burgos,141,1.8,3.4,4.33,2026-11-28
-427,1570046,Valladolid,Real Sociedad II,141,1.7,3.75,4.5,2026-11-28
-428,1570041,Granada CF,AD Ceuta FC,141,1.45,4.2,6.0,2026-11-29
-429,1570044,Mallorca,Castellón,141,2.25,3.4,3.0,2026-11-29
-430,1570038,Cadiz,Cordoba,141,3.1,3.5,2.1,2026-11-29
-431,1570037,Almeria,Sporting Gijon,141,1.62,3.75,5.25,2026-11-29
-432,1570045,Oviedo,Celta de Vigo II,141,1.5,4.0,5.75,2026-11-30
-433,1570055,Real Sociedad II,Leganes,141,,,,2026-12-05
-434,1570056,Sabadell,Eibar,141,,,,2026-12-05
-435,1570047,FC Andorra,Oviedo,141,,,,2026-12-05
-436,1570057,Tenerife,Eldense,141,,,,2026-12-05
-437,1570050,Celta de Vigo II,Mallorca,141,,,,2026-12-06
-438,1570049,Castellón,Almeria,141,,,,2026-12-06
-439,1570053,Sporting Gijon,Granada CF,141,,,,2026-12-06
-440,1570051,AD Ceuta FC,Albacete,141,,,,2026-12-06
-441,1570054,Girona,Valladolid,141,,,,2026-12-06
-442,1570048,Burgos,Cadiz,141,,,,2026-12-07
-443,1570052,Cordoba,Las Palmas,141,,,,2026-12-07
-444,1570010,Granada CF,Tenerife,141,,,,2026-12-09
-445,1570006,Castellón,Eibar,141,,,,2026-12-09
-446,1570003,FC Andorra,Mallorca,141,,,,2026-12-09
-447,1561458,Rubin,Akron,235,1.9,3.68,4.1,2026-11-28
-448,1561452,CSKA Moscow,Zenit,235,3.25,3.66,2.17,2026-11-28
-449,1561451,Baltika,Akhmat,235,1.98,3.44,4.1,2026-11-28
-450,1561457,FC Orenburg,Rodina Moskva,235,1.88,3.86,4.0,2026-11-29
-451,1561454,FC Rostov,FC Krasnodar,235,3.32,3.42,2.23,2026-11-29
-452,1561455,Krylia Sovetov,Dynamo,235,4.2,3.9,1.83,2026-11-29
-453,1561456,Lokomotiv,Dinamo Makhachkala,235,1.83,3.84,4.25,2026-11-29
-454,1561453,Fakel,Spartak Moscow,235,6.85,4.45,1.49,2026-11-30
-455,1561461,Dinamo Makhachkala,Krylia Sovetov,235,2.24,3.32,3.4,2026-12-04
-456,1561460,Akron,FC Orenburg,235,2.52,3.35,2.89,2026-12-05
-457,1561464,Rodina Moskva,CSKA Moscow,235,5.85,4.35,1.56,2026-12-05
-458,1561466,Zenit,Baltika,235,1.41,4.7,8.4,2026-12-05
-459,1561459,Akhmat,Lokomotiv,235,2.11,3.54,3.5,2026-12-05
-460,1561462,Fakel,FC Rostov,235,3.3,3.32,2.29,2026-12-06
-461,1561465,Spartak Moscow,Dynamo,235,2.1,3.72,3.38,2026-12-06
-462,1561463,FC Krasnodar,Rubin,235,1.6,4.1,5.8,2026-12-06
+0,1557493,Liverpool,Sunderland,39,1.3,5.75,9.0,2026-12-02
+1,1557490,Chelsea,Crystal Palace,39,1.6,4.33,5.0,2026-12-02
+2,1557494,Manchester City,Leeds,39,1.65,4.1,4.75,2026-12-02
+3,1557492,Hull City,Nottingham Forest,39,4.0,3.5,1.91,2026-12-02
+4,1557495,Newcastle,Manchester United,39,2.25,3.9,2.8,2026-12-02
+5,1557488,Bournemouth,Brighton,39,2.15,3.4,3.3,2026-12-02
+6,1557489,Brentford,Arsenal,39,3.8,3.6,1.95,2026-12-02
+7,1557487,Aston Villa,Everton,39,1.91,3.7,3.8,2026-12-02
+8,1557496,Tottenham,Fulham,39,1.75,3.6,4.75,2026-12-03
+9,1557500,Chelsea,Liverpool,39,3.1,3.6,2.05,2026-12-05
+10,1557503,Manchester United,Coventry,39,1.45,4.33,5.5,2026-12-05
+11,1557498,Bournemouth,Hull City,39,1.38,4.75,7.0,2026-12-05
+12,1557502,Leeds,Ipswich,39,1.48,4.2,5.75,2026-12-05
+13,1557497,Aston Villa,Crystal Palace,39,1.62,4.1,4.75,2026-12-05
+14,1557505,Nottingham Forest,Brighton,39,2.75,3.4,2.4,2026-12-05
+15,1557499,Brentford,Manchester City,39,3.4,3.9,1.9,2026-12-05
+16,1557504,Newcastle,Sunderland,39,1.8,3.7,4.1,2026-12-06
+17,1557501,Everton,Fulham,39,2.38,3.4,3.0,2026-12-06
+18,1557506,Tottenham,Arsenal,39,3.5,3.4,2.05,2026-12-06
+19,1557511,Fulham,Brentford,39,2.9,3.5,2.25,2026-12-12
+20,1557514,Liverpool,Leeds,39,,,,2026-12-12
+21,1557513,Ipswich,Newcastle,39,,,,2026-12-12
+22,1557515,Manchester City,Chelsea,39,,,,2026-12-12
+23,1557507,Arsenal,Bournemouth,39,,,,2026-12-13
+24,1557508,Brighton,Everton,39,,,,2026-12-13
+25,1557516,Sunderland,Nottingham Forest,39,,,,2026-12-13
+26,1557509,Coventry,Aston Villa,39,,,,2026-12-13
+27,1557510,Crystal Palace,Manchester United,39,,,,2026-12-13
+28,1557512,Hull City,Tottenham,39,,,,2026-12-14
+29,1552844,Toulouse,Paris Saint Germain,61,6.5,4.75,1.45,2026-12-04
+30,1552838,Lille,Auxerre,61,1.53,4.0,6.5,2026-12-05
+31,1552840,Monaco,Angers,61,1.25,6.25,11.0,2026-12-05
+32,1552843,Strasbourg,Lorient,61,2.0,3.4,3.8,2026-12-05
+33,1552841,Paris FC,Le Mans,61,1.44,4.5,7.0,2026-12-05
+34,1552837,Lens,Le Havre,61,1.33,5.5,8.5,2026-12-05
+35,1552845,Estac Troyes,Lyon,61,3.9,3.6,1.91,2026-12-06
+36,1552842,Rennes,Stade Brestois 29,61,2.0,3.75,3.5,2026-12-06
+37,1552839,Marseille,Nice,61,1.91,3.8,3.7,2026-12-06
+38,1552847,Auxerre,Toulouse,61,3.4,3.4,2.05,2026-12-11
+39,1552852,Paris Saint Germain,Paris FC,61,1.44,4.75,6.0,2026-12-12
+40,1552846,Angers,Strasbourg,61,4.0,3.7,1.83,2026-12-12
+41,1552851,Nice,Lens,61,2.38,3.7,2.7,2026-12-12
+42,1552848,Stade Brestois 29,Estac Troyes,61,1.83,3.5,4.2,2026-12-12
+43,1552849,Le Havre,Le Mans,61,2.6,3.4,2.6,2026-12-12
+44,1552850,Lorient,Lille,61,3.1,3.1,2.3,2026-12-13
+45,1552853,Rennes,Monaco,61,2.25,3.5,2.88,2026-12-13
+46,1552854,Lyon,Marseille,61,2.0,3.5,3.4,2026-12-13
+47,1575239,Bayern München,SC Paderborn 07,78,1.18,8.5,12.0,2026-12-04
+48,1575242,SC Freiburg,1899 Hoffenheim,78,1.8,4.1,4.0,2026-12-05
+49,1575241,Bayer Leverkusen,Borussia Mönchengladbach,78,1.25,6.5,9.0,2026-12-05
+50,1575244,FC Augsburg,1. FC Köln,78,2.0,4.0,3.3,2026-12-05
+51,1575240,RB Leipzig,FSV Mainz 05,78,1.53,4.75,5.25,2026-12-05
+52,1575245,Union Berlin,Hamburger SV,78,2.4,3.5,2.88,2026-12-05
+53,1575243,Eintracht Frankfurt,Werder Bremen,78,2.05,3.8,3.25,2026-12-05
+54,1575246,FC Schalke 04,Borussia Dortmund,78,5.0,4.33,1.62,2026-12-06
+55,1575247,SV Elversberg,VfB Stuttgart,78,3.6,4.33,1.83,2026-12-06
+56,1575253,Hamburger SV,FC Schalke 04,78,2.2,3.5,3.1,2026-12-11
+57,1575250,Borussia Dortmund,FC Augsburg,78,1.42,4.75,5.75,2026-12-12
+58,1575251,VfB Stuttgart,Union Berlin,78,1.33,5.25,7.0,2026-12-12
+59,1575256,SC Paderborn 07,SV Elversberg,78,2.15,3.7,2.9,2026-12-12
+60,1575254,1. FC Köln,RB Leipzig,78,3.6,4.1,1.8,2026-12-12
+61,1575249,Borussia Mönchengladbach,Eintracht Frankfurt,78,2.6,3.8,2.35,2026-12-12
+62,1575252,FSV Mainz 05,SC Freiburg,78,2.55,3.5,2.55,2026-12-13
+63,1575248,1899 Hoffenheim,Bayern München,78,5.5,4.75,1.48,2026-12-13
+64,1575255,Werder Bremen,Bayer Leverkusen,78,3.4,3.9,1.95,2026-12-13
+65,1570561,Real Sociedad,Real Madrid,140,6.25,5.5,1.4,2026-12-02
+66,1570555,Barcelona,Atletico Madrid,140,1.38,5.5,6.5,2026-12-02
+67,1570473,Alaves,Espanyol,140,2.0,3.4,3.9,2026-12-04
+68,1570479,Racing Santander,Deportivo La Coruna,140,2.3,3.75,2.9,2026-12-05
+69,1570480,Rayo Vallecano,Levante,140,1.75,3.8,4.5,2026-12-05
+70,1570482,Villarreal,Real Sociedad,140,1.75,4.33,4.0,2026-12-05
+71,1570476,Barcelona,Celta Vigo,140,1.11,10.0,17.0,2026-12-05
+72,1570478,Osasuna,Elche,140,2.0,3.6,3.6,2026-12-06
+73,1570474,Athletic Club,Real Madrid,140,4.75,4.0,1.62,2026-12-06
+74,1570477,Getafe,Valencia,140,2.5,2.9,3.2,2026-12-06
+75,1570475,Atletico Madrid,Real Betis,140,1.6,4.33,5.0,2026-12-06
+76,1570481,Sevilla,Malaga,140,1.42,4.5,7.5,2026-12-07
+77,1570483,Atletico Madrid,Valencia,140,1.3,5.25,9.0,2026-12-13
+78,1570492,Villarreal,Rayo Vallecano,140,1.6,4.1,5.0,2026-12-13
+79,1570489,Malaga,Barcelona,140,13.0,7.5,1.14,2026-12-13
+80,1570488,Levante,Alaves,140,2.55,3.3,2.62,2026-12-13
+81,1570487,Espanyol,Celta Vigo,140,,,,2026-12-13
+82,1570490,Real Madrid,Osasuna,140,,,,2026-12-13
+83,1570484,Real Betis,Racing Santander,140,1.38,4.75,7.0,2026-12-13
+84,1570485,Deportivo La Coruna,Athletic Club,140,3.0,3.3,2.25,2026-12-13
+85,1570491,Real Sociedad,Getafe,140,,,,2026-12-13
+86,1570486,Elche,Sevilla,140,3.1,3.4,2.2,2026-12-13
+87,1550218,Bologna,AS Roma,135,4.75,4.1,1.67,2026-12-04
+88,1550224,Monza,Como,135,7.5,4.75,1.4,2026-12-05
+89,1550220,Frosinone,Inter,135,5.5,5.25,1.48,2026-12-05
+90,1550225,Napoli,Lecce,135,1.3,5.75,8.5,2026-12-05
+91,1550221,Genoa,Torino,135,2.2,3.1,3.6,2026-12-06
+92,1550223,Lazio,Atalanta,135,1.95,3.8,3.5,2026-12-06
+93,1550222,Juventus,Udinese,135,1.42,4.5,7.5,2026-12-06
+94,1550217,AC Milan,Parma,135,1.2,7.0,13.0,2026-12-06
+95,1550226,Venezia,Sassuolo,135,2.25,3.4,3.2,2026-12-07
+96,1550219,Fiorentina,Cagliari,135,1.67,3.8,5.25,2026-12-07
+97,1550236,Udinese,Frosinone,135,2.8,3.6,2.3,2026-12-11
+98,1550228,Cagliari,Venezia,135,2.5,3.25,2.7,2026-12-12
+99,1550233,Lecce,Sassuolo,135,2.62,3.3,2.55,2026-12-12
+100,1550229,Como,Bologna,135,1.5,4.1,5.75,2026-12-12
+101,1550232,Lazio,AS Roma,135,3.5,3.6,1.95,2026-12-13
+102,1550230,Inter,Torino,135,1.22,6.25,12.0,2026-12-13
+103,1550235,Parma,Fiorentina,135,4.5,3.9,1.65,2026-12-13
+104,1550234,Napoli,AC Milan,135,2.25,3.4,3.1,2026-12-13
+105,1550227,Atalanta,Genoa,135,1.75,3.6,4.2,2026-12-14
+106,1550231,Juventus,Monza,135,1.33,4.75,8.5,2026-12-14
+107,1552250,Telstar,Groningen,88,3.1,3.75,2.15,2026-12-04
+108,1552251,Willem II,Feyenoord,88,13.0,7.0,1.2,2026-12-05
+109,1552249,Sparta Rotterdam,NEC Nijmegen,88,3.0,4.0,2.1,2026-12-05
+110,1552244,AZ Alkmaar,PSV Eindhoven,88,2.9,3.8,2.25,2026-12-05
+111,1552248,Fortuna Sittard,PEC Zwolle,88,2.15,3.6,3.2,2026-12-05
+112,1552247,Heerenveen,Cambuur,88,1.62,4.5,4.75,2026-12-06
+113,1552243,Ajax,Utrecht,88,1.33,5.5,8.0,2026-12-06
+114,1552246,GO Ahead Eagles,Twente,88,5.25,4.75,1.53,2026-12-06
+115,1552245,ADO Den Haag,Excelsior,88,2.45,3.6,2.75,2026-12-06
+116,1552258,Utrecht,Fortuna Sittard,88,1.85,3.8,3.7,2026-12-12
+117,1552255,Heerenveen,GO Ahead Eagles,88,1.73,4.1,4.1,2026-12-12
+118,1552260,PEC Zwolle,Excelsior,88,2.4,3.6,2.62,2026-12-12
+119,1552256,PSV Eindhoven,Telstar,88,1.09,10.0,19.0,2026-12-13
+120,1552259,Willem II,ADO Den Haag,88,3.0,3.75,2.1,2026-12-13
+121,1552254,Groningen,Feyenoord,88,4.2,4.2,1.7,2026-12-13
+122,1552253,AZ Alkmaar,NEC Nijmegen,88,1.45,4.75,5.5,2026-12-13
+123,1552257,Twente,Sparta Rotterdam,88,,,,2026-12-13
+124,1552252,Ajax,Cambuur,88,1.2,7.0,10.0,2026-12-13
+125,1555441,FC Vaduz,BSC Young Boys,207,4.5,4.75,1.57,2026-12-05
+126,1555440,FC Thun,FC Luzern,207,2.45,4.0,2.4,2026-12-05
+127,1555442,FC Zurich,FC Lugano,207,3.5,3.9,1.9,2026-12-05
+128,1555437,FC Basel 1893,Servette FC,207,2.25,3.75,2.8,2026-12-06
+129,1555439,FC ST. Gallen,Grasshoppers,207,1.36,5.5,6.5,2026-12-06
+130,1555438,Lausanne,FC Sion,207,3.6,4.0,1.85,2026-12-06
+131,1555448,FC Zurich,Grasshoppers,207,,,,2026-12-12
+132,1555446,FC ST. Gallen,FC Vaduz,207,,,,2026-12-12
+133,1555447,BSC Young Boys,Lausanne,207,,,,2026-12-12
+134,1555444,FC Luzern,Servette FC,207,,,,2026-12-13
+135,1555443,FC Lugano,FC Thun,207,,,,2026-12-13
+136,1555445,FC Sion,FC Basel 1893,207,,,,2026-12-13
+137,1575562,Sporting CP,Maritimo,94,1.2,6.5,13.0,2026-12-04
+138,1575559,Nacional,Benfica,94,13.0,8.0,1.17,2026-12-05
+139,1575561,Santa Clara,FC Porto,94,8.0,4.2,1.44,2026-12-05
+140,1575555,SC Braga,Arouca,94,1.57,3.8,6.0,2026-12-05
+141,1575560,Rio Ave,Casa Pia,94,2.2,3.2,3.3,2026-12-06
+142,1575557,Estrela,GIL Vicente,94,2.62,3.2,2.62,2026-12-06
+143,1575556,Estoril,Vitória SC,94,3.4,3.6,2.0,2026-12-06
+144,1575558,Famalicao,Academico Viseu,94,1.85,3.4,4.0,2026-12-06
+145,1575554,Alverca,Moreirense,94,1.83,3.4,4.2,2026-12-07
+146,1575563,Academico Viseu,Arouca,94,,,,2026-12-11
+147,1575566,Estoril,Santa Clara,94,,,,2026-12-12
+148,1575569,Maritimo,Rio Ave,94,,,,2026-12-12
+149,1575568,GIL Vicente,Sporting CP,94,,,,2026-12-12
+150,1575570,Moreirense,Famalicao,94,,,,2026-12-13
+151,1575565,Casa Pia,Nacional,94,,,,2026-12-13
+152,1575571,Vitória SC,Alverca,94,,,,2026-12-13
+153,1575567,FC Porto,Estrela,94,,,,2026-12-13
+154,1575564,Benfica,SC Braga,94,,,,2026-12-14
+155,1584488,Galatasaray,Rizespor,203,1.33,5.0,7.0,2026-12-04
+156,1584491,Konyaspor,Gaziantep FK,203,1.83,3.5,3.9,2026-12-05
+157,1584484,Amed,Alanyaspor,203,1.5,4.0,5.75,2026-12-05
+158,1584485,Başakşehir,Fenerbahçe,203,3.6,3.8,1.85,2026-12-05
+159,1584487,Erzurumspor FK,Kocaelispor,203,2.5,3.0,2.8,2026-12-06
+160,1584486,Beşiktaş,Samsunspor,203,1.22,5.75,10.0,2026-12-06
+161,1584489,Gençlerbirliği S.K.,Eyüpspor,203,1.44,4.33,6.5,2026-12-06
+162,1584492,Trabzonspor,Çorum FK,203,1.4,4.5,6.25,2026-12-06
+163,1584490,Kasımpaşa,Göztepe,203,2.45,3.3,2.7,2026-12-07
+164,1584494,Çorum FK,Amed,203,2.45,3.5,2.5,2026-12-11
+165,1584495,Erzurumspor FK,Kasımpaşa,203,2.45,3.0,2.8,2026-12-12
+166,1584493,Alanyaspor,Samsunspor,203,2.3,3.2,2.8,2026-12-12
+167,1584496,Eyüpspor,Galatasaray,203,15.0,7.5,1.14,2026-12-12
+168,1584500,Kocaelispor,Gençlerbirliği S.K.,203,2.1,3.1,3.4,2026-12-13
+169,1584499,Göztepe,Konyaspor,203,,,,2026-12-13
+170,1584501,Rizespor,Başakşehir,203,2.3,3.5,2.62,2026-12-13
+171,1584497,Fenerbahçe,Trabzonspor,203,,,,2026-12-13
+172,1584498,Gaziantep FK,Beşiktaş,203,,,,2026-12-14
+173,1558701,Genk,OH Leuven,144,,,,2026-12-11
+174,1558703,Kortrijk,Lommel United,144,,,,2026-12-12
+175,1558705,RAAL La Louvière,Antwerp,144,,,,2026-12-12
+176,1558706,Zulte Waregem,Standard Liege,144,,,,2026-12-12
+177,1558699,SK Beveren,Cercle Brugge,144,,,,2026-12-12
+178,1558698,Anderlecht,Charleroi,144,,,,2026-12-13
+179,1558700,Club Brugge KV,KVC Westerlo,144,,,,2026-12-13
+180,1558704,KV Mechelen,Union St. Gilloise,144,,,,2026-12-13
+181,1558702,Gent,St. Truiden,144,,,,2026-12-13
+182,1593376,Olympiakos Piraeus,AEK Athens FC,197,2.05,3.3,3.4,2026-12-05
+183,1593374,Kalamata,Levadiakos,197,2.45,3.2,2.75,2026-12-06
+184,1593373,Asteras Tripolis,Kifisia,197,2.2,3.0,3.25,2026-12-06
+185,1593377,Panathinaikos,Aris Thessalonikis,197,1.36,4.5,7.5,2026-12-06
+186,1593379,PAOK,Volos NFC,197,1.2,6.25,15.0,2026-12-06
+187,1593375,OFI,Iraklis 1908,197,1.9,3.4,4.0,2026-12-06
+188,1593378,Panetolikos,Atromitos,197,3.2,3.2,2.2,2026-12-07
+189,1593383,Kalamata,Panetolikos,197,2.12,3.52,3.14,2026-12-12
+190,1593385,Levadiakos,Asteras Tripolis,197,2.11,3.46,3.2,2026-12-12
+191,1593382,Iraklis 1908,Aris Thessalonikis,197,3.12,3.5,2.13,2026-12-12
+192,1593381,Atromitos,Olympiakos Piraeus,197,7.2,4.5,1.4,2026-12-13
+193,1593380,AEK Athens FC,Volos NFC,197,1.16,6.7,16.75,2026-12-13
+194,1593386,PAOK,Panathinaikos,197,2.44,3.48,2.65,2026-12-13
+195,1593384,Kifisia,OFI,197,,,,2026-12-14
+196,1492481,Bahia,Atletico-MG,71,1.9,3.5,4.1,2026-12-03
+197,1492486,Palmeiras,Coritiba,71,3.2,3.4,2.25,2026-12-03
+198,1492484,Flamengo,Chapecoense-sc,71,1.09,12.0,19.0,2026-12-03
+199,1492488,Santos,Botafogo,71,1.75,3.9,4.5,2026-12-03
+200,1492485,Gremio,Mirassol,71,1.83,3.6,4.5,2026-12-03
+201,1492489,Vasco DA Gama,Vitoria,71,1.45,4.5,7.0,2026-12-03
+202,1492480,Atletico Paranaense,Sao Paulo,71,1.53,3.9,7.0,2026-12-03
+203,1492483,Cruzeiro,Internacional,71,2.1,3.7,3.25,2026-12-03
+204,1492482,RB Bragantino,Fluminense,71,1.65,4.0,5.0,2026-12-03
+205,1492487,Remo,Corinthians,71,5.25,3.5,1.73,2026-12-03
+206,1556721,Kilmarnock,Hibernian,179,3.1,3.5,2.2,2026-12-02
+207,1556718,Dundee,Celtic,179,7.5,5.5,1.33,2026-12-02
+208,1556720,Heart Of Midlothian,Aberdeen,179,1.53,4.1,5.75,2026-12-02
+209,1556722,Rangers,Dundee Utd,179,1.22,7.0,9.0,2026-12-02
+210,1556723,ST Johnstone,ST Mirren,179,1.95,3.6,3.7,2026-12-02
+211,1556719,Falkirk,Motherwell,179,2.35,3.4,2.9,2026-12-02
+212,1556725,Celtic,ST Johnstone,179,1.18,7.0,12.0,2026-12-05
+213,1556724,Aberdeen,Dundee Utd,179,2.35,3.75,2.55,2026-12-05
+214,1556726,Dundee,Falkirk,179,2.88,3.75,2.1,2026-12-05
+215,1556728,Motherwell,Kilmarnock,179,1.67,4.1,4.2,2026-12-05
+216,1556729,ST Mirren,Heart Of Midlothian,179,4.2,4.2,1.65,2026-12-05
+217,1556727,Hibernian,Rangers,179,4.6,4.33,1.57,2026-12-07
+218,1556734,Kilmarnock,Dundee,179,2.0,3.8,3.2,2026-12-12
+219,1556731,Dundee Utd,ST Mirren,179,1.65,4.1,4.33,2026-12-12
+220,1556732,Falkirk,Aberdeen,179,2.2,3.5,3.0,2026-12-12
+221,1556735,ST Johnstone,Rangers,179,,,,2026-12-13
+222,1556730,Celtic,Hibernian,179,,,,2026-12-13
+223,1556733,Heart Of Midlothian,Motherwell,179,1.5,4.5,5.5,2026-12-13
+224,1556906,Livingston,Raith Rovers,180,1.85,3.4,3.6,2026-12-04
+225,1556908,Partick,Dunfermline,180,1.95,3.4,3.25,2026-12-05
+226,1556907,Morton,Inverness CT,180,4.33,3.9,1.57,2026-12-05
+227,1556909,Queen's Park,Arbroath,180,2.8,3.2,2.25,2026-12-05
+228,1556910,Stenhousemuir,Ayr Utd,180,2.38,3.2,2.62,2026-12-05
+229,1556911,Arbroath,Partick,180,,,,2026-12-11
+230,1556914,Inverness CT,Queen's Park,180,,,,2026-12-12
+231,1556915,Raith Rovers,Morton,180,,,,2026-12-12
+232,1556912,Ayr Utd,Livingston,180,,,,2026-12-12
+233,1556913,Dunfermline,Stenhousemuir,180,,,,2026-12-12
+234,1556902,Dunfermline,Morton,180,,,,2026-12-15
+235,1647402,FC Anyang,Gwangju FC,292,1.85,3.6,3.6,2026-12-05
+236,1647404,Jeju United FC,Bucheon FC 1995,292,1.85,3.4,3.9,2026-12-05
+237,1647403,Gimcheon Sangmu FC,Pohang Steelers,292,2.45,3.25,2.7,2026-12-05
+238,1647388,Gangwon FC,FC Seoul,292,2.25,3.25,2.8,2026-12-06
+239,1647387,Daejeon Citizen,Ulsan Hyundai FC,292,2.15,3.5,2.88,2026-12-06
+240,1647389,Jeonbuk Motors,Incheon United,292,2.15,3.3,3.1,2026-12-06
+241,1653410,River Plate,Independiente,128,1.53,3.8,6.5,2026-12-06
+242,1653411,Rosario Central,Boca Juniors,128,2.9,3.0,2.5,2026-12-06
+243,1636297,Marseille,Celta Vigo,3,,,,2026-12-10
+244,1636323,Rennes,Dinamo Zagreb,3,,,,2026-12-10
+245,1636221,AZ Alkmaar,Sturm Graz,3,,,,2026-12-10
+246,1636271,Jagiellonia,Crystal Palace,3,,,,2026-12-10
+247,1636214,Anderlecht,1899 Hoffenheim,3,,,,2026-12-10
+248,1636263,Hapoel Beer Sheva,Juventus,3,,,,2026-12-10
+249,1636313,Omonia Nicosia,Celtic,3,,,,2026-12-10
+250,1636216,Ararat-Armenia,NEC Nijmegen,3,,,,2026-12-10
+251,1636237,Bournemouth,Plzen,3,,,,2026-12-10
+252,1636292,Lyon,Union St. Gilloise,3,,,,2026-12-10
+253,1636226,Bayer Leverkusen,Beşiktaş,3,,,,2026-12-10
+254,1636230,Benfica,OFI,3,,,,2026-12-10
+255,1636281,Lech Poznan,Ferencvarosi TC,3,,,,2026-12-10
+256,1636209,AC Milan,Sunderland,3,,,,2026-12-10
+257,1636322,Real Sociedad,Torreense,3,,,,2026-12-10
+258,1636331,Red Bull Salzburg,Sparta Praha,3,,,,2026-12-10
+259,1636284,Levski Sofia,Lillestrom,3,,,,2026-12-10
+260,1636240,Celje,Olympiakos Piraeus,3,,,,2026-12-10
+261,1635749,Villarreal,Sabah FA,2,1.2,7.0,12.0,2026-12-08
+262,1635744,Viking,Feyenoord,2,2.62,4.0,2.25,2026-12-08
+263,1635696,Manchester United,RB Leipzig,2,1.91,4.33,3.25,2026-12-08
+264,1635618,Aston Villa,Paris Saint Germain,2,3.6,4.1,1.85,2026-12-08
+265,1635633,Bayern München,Slavia Praha,2,1.22,6.5,12.0,2026-12-08
+266,1635699,Napoli,Club Brugge KV,2,1.73,4.2,4.0,2026-12-08
+267,1635615,AS Roma,Sporting CP,2,1.62,3.9,5.25,2026-12-08
+268,1635626,Barcelona,Manchester City,2,1.73,4.75,3.7,2026-12-08
+269,1635608,AEK Athens FC,Galatasaray,2,2.5,3.6,2.5,2026-12-08
+270,1635637,Real Betis,Como,2,2.6,3.9,2.4,2026-12-09
+271,1635732,Slovan Bratislava,Shakhtar Donetsk,2,4.5,4.0,1.67,2026-12-09
+272,1635687,Liverpool,FC Porto,2,1.48,4.33,6.25,2026-12-09
+273,1635610,Arsenal,Real Madrid,2,2.15,3.8,2.9,2026-12-09
+274,1635680,Lens,Bodo/Glimt,2,2.15,3.6,3.0,2026-12-09
+275,1635650,Borussia Dortmund,Inter,2,2.55,3.5,2.55,2026-12-09
+276,1635740,VfB Stuttgart,Lille,2,1.7,4.2,4.2,2026-12-09
+277,1635706,PSV Eindhoven,Atletico Madrid,2,3.3,4.0,1.95,2026-12-09
+278,1635676,Lask Linz,Fenerbahçe,2,2.75,3.75,2.3,2026-12-09
+279,1612289,El Geish,Wadi Degla,233,3.1,2.75,2.5,2026-12-08
+280,1612290,National Bank of Egypt,El Gouna FC,233,1.62,3.3,6.0,2026-12-08
+281,1612291,Al Ittihad,Enppi,233,,,,2026-12-08
+282,1612292,Ceramica Cleopatra,El Mokawloon,233,,,,2026-12-08
+283,1612293,Petrojet,Pyramids FC,233,,,,2026-12-09
+284,1612295,Zamalek SC,AL Masry,233,,,,2026-12-09
+285,1612294,Future FC,Olympic El Qanah,233,,,,2026-12-09
+286,1612296,Asyut Petrol,Masr,233,,,,2026-12-10
+287,1612298,Ghazl El Mehalla,Al Ahly,233,,,,2026-12-10
+288,1612297,Abu Qair Semad,Smouha SC,233,,,,2026-12-10
+289,1612299,Smouha SC,Zamalek SC,233,,,,2026-12-14
+290,1612300,Pyramids FC,National Bank of Egypt,233,,,,2026-12-14
+291,1612301,Masr,Petrojet,233,,,,2026-12-14
+292,1612303,El Gouna FC,Abu Qair Semad,233,,,,2026-12-15
+293,1612302,Al Ahly,Asyut Petrol,233,,,,2026-12-15
+294,1612305,Wadi Degla,Ceramica Cleopatra,233,,,,2026-12-15
+295,1612304,Olympic El Qanah,Al Ittihad,233,,,,2026-12-15
+296,1612306,El Mokawloon,Future FC,233,,,,2026-12-16
+297,1612307,AL Masry,Ghazl El Mehalla,233,,,,2026-12-16
+298,1612308,Enppi,El Geish,233,,,,2026-12-16
+299,1653454,Toluca,Cruz Azul,262,2.15,3.6,3.2,2026-12-03
+300,1653453,Monterrey,Guadalajara Chivas,262,2.35,3.3,3.1,2026-12-04
+301,1653456,Guadalajara Chivas,Monterrey,262,,,,2026-12-05
+302,1653455,Cruz Azul,Toluca,262,,,,2026-12-05
+303,1552546,Montpellier,Nantes,62,2.55,3.1,2.45,2026-12-04
+304,1552543,Dijon,Sochaux,62,1.8,3.3,3.9,2026-12-04
+305,1552542,Clermont Foot,Metz,62,3.0,3.1,2.15,2026-12-04
+306,1552545,Grenoble,Guingamp,62,3.0,3.2,2.1,2026-12-04
+307,1552541,Boulogne,PAU,62,2.2,3.0,3.0,2026-12-04
+308,1552540,Annecy,Laval,62,2.1,3.1,3.1,2026-12-04
+309,1552544,Dunkerque,RED Star FC 93,62,2.62,3.1,2.38,2026-12-05
+310,1552548,Saint Etienne,Nancy,62,1.7,3.3,4.33,2026-12-05
+311,1552547,Rodez,Reims,62,2.88,3.4,2.15,2026-12-07
+312,1552554,Nantes,Annecy,62,1.5,3.7,5.5,2026-12-11
+313,1552550,Guingamp,Dijon,62,2.1,3.25,3.0,2026-12-11
+314,1552553,Nancy,Clermont Foot,62,1.45,3.8,5.75,2026-12-11
+315,1552551,Laval,Dunkerque,62,2.45,3.2,2.55,2026-12-11
+316,1552549,Boulogne,Rodez,62,2.15,3.1,3.0,2026-12-11
+317,1552556,RED Star FC 93,Grenoble,62,1.48,3.7,5.75,2026-12-12
+318,1552555,PAU,Saint Etienne,62,4.5,3.5,1.62,2026-12-12
+319,1552552,Metz,Reims,62,2.5,3.25,2.4,2026-12-12
+320,1552557,Sochaux,Montpellier,62,3.3,3.2,2.0,2026-12-14
+321,1576251,Arminia Bielefeld,Dynamo Dresden,79,1.83,3.7,3.9,2026-12-04
+322,1576252,Energie Cottbus,VfL Osnabrück,79,2.5,3.7,2.5,2026-12-04
+323,1576257,1. FC Nürnberg,VfL Bochum,79,2.05,3.6,3.1,2026-12-05
+324,1576255,1. FC Kaiserslautern,SpVgg Greuther Fürth,79,1.85,3.6,3.6,2026-12-05
+325,1576256,Karlsruher SC,Holstein Kiel,79,2.6,3.5,2.45,2026-12-05
+326,1576254,Hannover 96,Hertha BSC,79,2.8,3.7,2.2,2026-12-05
+327,1576259,VfL Wolfsburg,1. FC Magdeburg,79,1.7,4.0,4.0,2026-12-06
+328,1576253,SV Darmstadt 98,Eintracht Braunschweig,79,2.38,3.4,2.7,2026-12-06
+329,1576258,FC St. Pauli,1. FC Heidenheim,79,2.1,3.6,3.0,2026-12-06
+330,1576266,1. FC Magdeburg,1. FC Nürnberg,79,,,,2026-12-11
+331,1576260,Arminia Bielefeld,1. FC Kaiserslautern,79,,,,2026-12-11
+332,1576264,Hertha BSC,SV Darmstadt 98,79,,,,2026-12-12
+333,1576265,Holstein Kiel,Hannover 96,79,,,,2026-12-12
+334,1576262,Eintracht Braunschweig,Karlsruher SC,79,,,,2026-12-12
+335,1576267,Dynamo Dresden,Energie Cottbus,79,,,,2026-12-12
+336,1576261,VfL Bochum,1. FC Heidenheim,79,,,,2026-12-13
+337,1576263,SpVgg Greuther Fürth,VfL Wolfsburg,79,,,,2026-12-13
+338,1576268,VfL Osnabrück,FC St. Pauli,79,,,,2026-12-13
+339,1601641,Pisa,Sampdoria,136,1.8,3.3,4.75,2026-12-04
+340,1601642,Hellas Verona,Palermo,136,2.55,3.3,2.55,2026-12-05
+341,1601634,Cesena,Carrarese,136,2.3,3.2,3.1,2026-12-05
+342,1601635,Cremonese,Catanzaro,136,1.75,3.5,4.5,2026-12-05
+343,1601636,Virtus Entella,Empoli,136,1.95,3.25,3.75,2026-12-05
+344,1601633,Avellino,Sudtirol,136,1.75,3.4,4.5,2026-12-05
+345,1601639,Modena,Arezzo,136,1.4,4.33,8.0,2026-12-05
+346,1601638,Mantova,Ascoli,136,1.95,3.5,3.7,2026-12-05
+347,1601640,Padova,Vicenza Virtus,136,2.35,3.2,3.0,2026-12-05
+348,1601637,Juve Stabia,Benevento,136,3.2,3.3,2.2,2026-12-05
+349,1601651,Sampdoria,Modena,136,2.8,3.0,2.45,2026-12-08
+350,1601652,Hellas Verona,Avellino,136,1.73,3.5,4.5,2026-12-08
+351,1601645,Benevento,Padova,136,1.85,3.25,4.0,2026-12-08
+352,1601644,Ascoli,Juve Stabia,136,2.03,3.25,3.66,2026-12-08
+353,1601648,Empoli,Sudtirol,136,,,,2026-12-08
+354,1601650,Palermo,Cremonese,136,1.85,3.25,4.0,2026-12-08
+355,1601643,Arezzo,Cesena,136,2.6,3.1,2.6,2026-12-08
+356,1601646,Carrarese,Pisa,136,3.25,3.25,2.1,2026-12-08
+357,1601649,Vicenza Virtus,Mantova,136,2.7,3.25,2.4,2026-12-08
+358,1601647,Catanzaro,Virtus Entella,136,2.4,3.2,2.8,2026-12-08
+359,1601661,Sampdoria,Vicenza Virtus,136,,,,2026-12-12
+360,1601654,Cesena,Palermo,136,,,,2026-12-12
+361,1601655,Cremonese,Carrarese,136,,,,2026-12-12
+362,1601656,Virtus Entella,Arezzo,136,,,,2026-12-12
+363,1601653,Avellino,Empoli,136,,,,2026-12-12
+364,1601660,Pisa,Ascoli,136,,,,2026-12-12
+365,1601657,Juve Stabia,Padova,136,,,,2026-12-12
+366,1601659,Modena,Catanzaro,136,,,,2026-12-12
+367,1601662,Sudtirol,Hellas Verona,136,,,,2026-12-12
+368,1601658,Mantova,Benevento,136,,,,2026-12-12
+369,1563307,Sheffield Utd,West Ham,40,3.2,3.3,2.25,2026-12-04
+370,1563309,Watford,Millwall,40,2.9,3.5,2.35,2026-12-05
+371,1563300,Bristol City,Swansea,40,2.6,3.3,2.7,2026-12-05
+372,1563299,Bolton,Blackburn,40,2.3,3.6,2.88,2026-12-05
+373,1563304,Middlesbrough,Derby,40,1.25,5.75,12.0,2026-12-05
+374,1563310,Wolves,Southampton,40,1.73,4.0,4.33,2026-12-05
+375,1563302,Cardiff,Lincoln,40,1.67,4.33,4.33,2026-12-05
+376,1563305,Norwich,Wrexham,40,1.75,3.8,4.33,2026-12-05
+377,1563308,Stoke City,QPR,40,2.45,3.4,2.8,2026-12-05
+378,1563303,Charlton,Birmingham,40,4.0,3.5,1.91,2026-12-05
+379,1563306,Portsmouth,West Brom,40,3.1,3.3,2.3,2026-12-05
+380,1563301,Burnley,Preston,40,1.65,4.0,4.75,2026-12-06
+381,1563313,Millwall,Sheffield Utd,40,,,,2026-12-08
+382,1563316,West Brom,Cardiff,40,,,,2026-12-08
+383,1563312,Blackburn,Norwich,40,,,,2026-12-08
+384,1563314,QPR,Wolves,40,,,,2026-12-08
+385,1563315,Swansea,Bolton,40,,,,2026-12-08
+386,1563318,Wrexham,Charlton,40,,,,2026-12-08
+387,1563317,West Ham,Middlesbrough,40,,,,2026-12-08
+388,1563311,Birmingham,Watford,40,,,,2026-12-08
+389,1563321,Preston,Portsmouth,40,,,,2026-12-09
+390,1563319,Derby,Bristol City,40,,,,2026-12-09
+391,1563320,Lincoln,Stoke City,40,,,,2026-12-09
+392,1563322,Southampton,Burnley,40,,,,2026-12-09
+393,1563324,Bolton,Wrexham,40,,,,2026-12-11
+394,1563329,Preston,Middlesbrough,40,,,,2026-12-12
+395,1563330,QPR,Watford,40,,,,2026-12-12
+396,1563332,Stoke City,West Brom,40,,,,2026-12-12
+397,1563334,Wolves,Millwall,40,,,,2026-12-12
+398,1563325,Cardiff,Southampton,40,,,,2026-12-12
+399,1563333,West Ham,Bristol City,40,,,,2026-12-12
+400,1563331,Sheffield Utd,Burnley,40,,,,2026-12-12
+401,1563323,Blackburn,Derby,40,,,,2026-12-12
+402,1563326,Charlton,Swansea,40,,,,2026-12-12
+403,1563328,Portsmouth,Birmingham,40,,,,2026-12-12
+404,1563327,Lincoln,Norwich,40,,,,2026-12-13
+405,1570055,Real Sociedad II,Leganes,141,2.2,3.4,3.0,2026-12-05
+406,1570056,Sabadell,Eibar,141,2.3,3.1,3.0,2026-12-05
+407,1570047,FC Andorra,Oviedo,141,2.15,3.25,3.25,2026-12-05
+408,1570057,Tenerife,Eldense,141,2.0,3.25,3.6,2026-12-05
+409,1570050,Celta de Vigo II,Mallorca,141,4.0,3.6,1.8,2026-12-06
+410,1570049,Castellón,Almeria,141,1.67,3.75,4.75,2026-12-06
+411,1570053,Sporting Gijon,Granada CF,141,2.2,3.1,3.2,2026-12-06
+412,1570051,AD Ceuta FC,Albacete,141,2.55,3.3,2.55,2026-12-06
+413,1570054,Girona,Valladolid,141,1.75,3.6,4.33,2026-12-06
+414,1570048,Burgos,Cadiz,141,1.8,3.4,4.33,2026-12-07
+415,1570052,Cordoba,Las Palmas,141,1.7,3.9,4.2,2026-12-07
+416,1570010,Granada CF,Tenerife,141,1.8,3.4,4.33,2026-12-09
+417,1570006,Castellón,Eibar,141,1.6,4.0,4.75,2026-12-09
+418,1570003,FC Andorra,Mallorca,141,3.0,3.3,2.25,2026-12-09
+419,1570064,Las Palmas,Celta de Vigo II,141,,,,2026-12-13
+420,1570065,Leganes,AD Ceuta FC,141,,,,2026-12-13
+421,1570061,Eibar,Sporting Gijon,141,,,,2026-12-13
+422,1570060,Cordoba,Castellón,141,,,,2026-12-13
+423,1570063,Granada CF,Girona,141,,,,2026-12-13
+424,1570067,Oviedo,Real Sociedad II,141,,,,2026-12-13
+425,1570068,Valladolid,Tenerife,141,,,,2026-12-13
+426,1570058,Almeria,Albacete,141,,,,2026-12-13
+427,1570059,Cadiz,Sabadell,141,,,,2026-12-13
+428,1570066,Mallorca,Burgos,141,,,,2026-12-13
+429,1570062,Eldense,FC Andorra,141,,,,2026-12-13
+430,1561461,Dinamo Makhachkala,Krylia Sovetov,235,2.54,3.34,2.88,2026-12-04
+431,1561460,Akron,FC Orenburg,235,2.85,3.35,2.55,2026-12-05
+432,1561464,Rodina Moskva,CSKA Moscow,235,4.4,4.3,1.72,2026-12-05
+433,1561466,Zenit,Baltika,235,1.55,4.1,6.55,2026-12-05
+434,1561459,Akhmat,Lokomotiv,235,2.13,3.54,3.46,2026-12-05
+435,1561462,Fakel,FC Rostov,235,3.38,3.24,2.29,2026-12-06
+436,1561465,Spartak Moscow,Dynamo,235,2.07,3.64,3.52,2026-12-06
+437,1561463,FC Krasnodar,Rubin,235,1.75,3.78,4.85,2026-12-06
