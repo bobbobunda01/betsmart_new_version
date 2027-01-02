@@ -4,7 +4,7 @@ flask
 numpy 
 pandas
 gunicorn
-scikit-learn
+scikit-learn==1.6.1
 pathlib
 typing
 logging
